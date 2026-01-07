@@ -1,0 +1,15 @@
+# Java
+*.class
+*.log
+
+# Build folders
+bin/
+target/
+out/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
